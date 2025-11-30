@@ -1,0 +1,10 @@
+﻿  AppSocketAppEqmxV1.cpp
+C:\Users\hp\Desktop\boostappcpp\AppSocketAppEqmxV1\AppSocketAppEqmxV1\AppSocketAppEqmxV1.cpp(65,14): warning C4244: 'initialisation' : conversion de 'SOCKET' en 'int', perte possible de données
+C:\Users\hp\Desktop\boostappcpp\AppSocketAppEqmxV1\AppSocketAppEqmxV1\EqmxConnRun.h(77,15): warning C4244: 'initialisation' : conversion de 'SOCKET' en 'int', perte possible de données
+  (compiler le fichier source 'AppSocketAppEqmxV1.cpp')
+  
+C:\Users\hp\Desktop\boostappcpp\AppSocketAppEqmxV1\AppSocketAppEqmxV1\AppSocketAppEqmxV1.cpp(111,1): warning C4715: '_runeqmx' : les chemins de contrôle ne retournent pas tous une valeur
+C:\Users\hp\Desktop\boostappcpp\AppSocketAppEqmxV1\AppSocketAppEqmxV1\EqmxConnRun.h(126,1): warning C4715: '_runeqmx_com' : les chemins de contrôle ne retournent pas tous une valeur
+  AppSocketAppEqmxV1.vcxproj -> C:\Users\hp\Desktop\boostappcpp\AppSocketAppEqmxV1\x64\Debug\AppSocketAppEqmxV1.exe
+  'pwsh.exe' n'est pas reconnu en tant que commande interne
+  ou externe, un programme exécutable ou un fichier de commandes.

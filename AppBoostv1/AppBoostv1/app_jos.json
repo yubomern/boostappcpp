@@ -1,0 +1,12 @@
+{
+"client_id ": " my_client_001",
+"host ": " 163.172.99.182",
+"loginreciver ": " SdkF1sdkf1",
+"loginsender ": " aP5kMob$$ile",
+"port ": " 1886",
+"topic_pub ": " devices/sender",
+"topic_sub ": " devices/receiver",
+"usernamereciver ": " sdkf1",
+"usernamesender ": " salt_apkmobile",
+"web_port ": " 18084"
+}
